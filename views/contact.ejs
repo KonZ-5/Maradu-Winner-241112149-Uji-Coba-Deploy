@@ -1,0 +1,11 @@
+<%- include('partials/header') %>
+<h1>Posts</h1>
+<ul>
+<h2><%= title %></h2>
+  <% data.forEach(data => { %>
+    <li>
+      <%= data.nim %> <%= data.nama %>
+    </li>
+  <% }) %>
+</ul>
+<%- include('partials/footer') %>
